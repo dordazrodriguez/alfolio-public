@@ -507,11 +507,3 @@ gtx-trading-broker/
 })();
 </script>
 
-## Roadmap
-
-- [ ] Alpaca Broker API integration for account onboarding, trading, and market data
-- [ ] Exchange-style trading terminal with order book and advanced order types
-- [ ] Multi-asset support: equities, options, and crypto in a unified workspace
-- [ ] Automation engine: strategy runners, scheduled rebalancing, and paper-to-live promotion
-- [ ] Portfolio analytics: P&L, risk metrics, and performance reporting
-- [ ] WebSocket streaming for real-time quotes, trades, and account updates

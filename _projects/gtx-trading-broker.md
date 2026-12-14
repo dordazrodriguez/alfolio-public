@@ -76,14 +76,14 @@ gtx-trading-broker/
 <div class="project-screenshots-grid" style="margin: 2rem 0;">
   <div class="row">
     <div class="col-md-6 mb-4">
-      <div class="screenshot-item" data-image="{{ '/assets/img/projects/gtx-trading-broker/gtx-dashboard.png' | relative_url }}" data-caption="GTX Trading Terminal - Combined exchange & brokerage dashboard" style="cursor: pointer; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.2s, box-shadow 0.2s;">
+      <div class="screenshot-item" data-image="{{ '/assets/img/projects/gtx-trading-broker/gtx-dashboard.png' | relative_url }}" data-caption="GTX Landing Page - Platform overview" style="cursor: pointer; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.2s, box-shadow 0.2s;">
         <div style="position: relative;">
-          <img src="{{ '/assets/img/projects/gtx-trading-broker/gtx-dashboard.png' | relative_url }}" alt="GTX Trading Terminal" class="img-fluid" style="width: 100%; height: auto; display: block;">
+          <img src="{{ '/assets/img/projects/gtx-trading-broker/gtx-dashboard.png' | relative_url }}" alt="GTX Landing Page" class="img-fluid" style="width: 100%; height: auto; display: block;">
           <div class="screenshot-overlay" style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s ease; pointer-events: none;">
             <i class="fas fa-expand" style="color: white; font-size: 2rem;"></i>
           </div>
         </div>
-        <p class="text-center mt-2 mb-0" style="font-size: 0.9rem; color: #666; padding: 0.5rem;">GTX Trading Terminal</p>
+        <p class="text-center mt-2 mb-0" style="font-size: 0.9rem; color: #666; padding: 0.5rem;">GTX Landing Page — Platform Overview</p>
       </div>
     </div>
     <div class="col-md-6 mb-4">
@@ -114,39 +114,39 @@ gtx-trading-broker/
       </div>
     </div>
     <div class="col-md-6 mb-4">
-      <div class="screenshot-item" data-image="{{ '/assets/img/projects/gtx-trading-broker/ibkr-04.png' | relative_url }}" data-caption="Portfolio Overview & Performance" style="cursor: pointer; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.2s, box-shadow 0.2s;">
+      <div class="screenshot-item" data-image="{{ '/assets/img/projects/gtx-trading-broker/ibkr-04.png' | relative_url }}" data-caption="Portfolio Positions & Account Metrics" style="cursor: pointer; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.2s, box-shadow 0.2s;">
         <div style="position: relative;">
-          <img src="{{ '/assets/img/projects/gtx-trading-broker/ibkr-04.png' | relative_url }}" alt="Portfolio Overview" class="img-fluid" style="width: 100%; height: auto; display: block;">
+          <img src="{{ '/assets/img/projects/gtx-trading-broker/ibkr-04.png' | relative_url }}" alt="Portfolio Positions" class="img-fluid" style="width: 100%; height: auto; display: block;">
           <div class="screenshot-overlay" style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s ease; pointer-events: none;"></div>
         </div>
-        <p class="text-center mt-2 mb-0" style="font-size: 0.9rem; color: #666; padding: 0.5rem;">Portfolio Overview & Performance</p>
+        <p class="text-center mt-2 mb-0" style="font-size: 0.9rem; color: #666; padding: 0.5rem;">Portfolio Positions & Account Metrics</p>
       </div>
     </div>
     <div class="col-md-6 mb-4">
-      <div class="screenshot-item" data-image="{{ '/assets/img/projects/gtx-trading-broker/ibkr-05.png' | relative_url }}" data-caption="Positions Blotter & P&L" style="cursor: pointer; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.2s, box-shadow 0.2s;">
+      <div class="screenshot-item" data-image="{{ '/assets/img/projects/gtx-trading-broker/ibkr-05.png' | relative_url }}" data-caption="Positions & Active Orders" style="cursor: pointer; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.2s, box-shadow 0.2s;">
         <div style="position: relative;">
-          <img src="{{ '/assets/img/projects/gtx-trading-broker/ibkr-05.png' | relative_url }}" alt="Positions Blotter" class="img-fluid" style="width: 100%; height: auto; display: block;">
+          <img src="{{ '/assets/img/projects/gtx-trading-broker/ibkr-05.png' | relative_url }}" alt="Positions and Active Orders" class="img-fluid" style="width: 100%; height: auto; display: block;">
           <div class="screenshot-overlay" style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s ease; pointer-events: none;"></div>
         </div>
-        <p class="text-center mt-2 mb-0" style="font-size: 0.9rem; color: #666; padding: 0.5rem;">Positions Blotter & P&L</p>
+        <p class="text-center mt-2 mb-0" style="font-size: 0.9rem; color: #666; padding: 0.5rem;">Positions & Active Orders</p>
       </div>
     </div>
     <div class="col-md-6 mb-4">
-      <div class="screenshot-item" data-image="{{ '/assets/img/projects/gtx-trading-broker/ibkr-06.png' | relative_url }}" data-caption="Order History & Trades" style="cursor: pointer; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.2s, box-shadow 0.2s;">
+      <div class="screenshot-item" data-image="{{ '/assets/img/projects/gtx-trading-broker/ibkr-06.png' | relative_url }}" data-caption="Command Palette & Panel Controls" style="cursor: pointer; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.2s, box-shadow 0.2s;">
         <div style="position: relative;">
-          <img src="{{ '/assets/img/projects/gtx-trading-broker/ibkr-06.png' | relative_url }}" alt="Order History" class="img-fluid" style="width: 100%; height: auto; display: block;">
+          <img src="{{ '/assets/img/projects/gtx-trading-broker/ibkr-06.png' | relative_url }}" alt="Command Palette and Panel Controls" class="img-fluid" style="width: 100%; height: auto; display: block;">
           <div class="screenshot-overlay" style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s ease; pointer-events: none;"></div>
         </div>
-        <p class="text-center mt-2 mb-0" style="font-size: 0.9rem; color: #666; padding: 0.5rem;">Order History & Trades</p>
+        <p class="text-center mt-2 mb-0" style="font-size: 0.9rem; color: #666; padding: 0.5rem;">Command Palette & Panel Controls</p>
       </div>
     </div>
     <div class="col-md-6 mb-4">
-      <div class="screenshot-item" data-image="{{ '/assets/img/projects/gtx-trading-broker/ibkr-07.png' | relative_url }}" data-caption="Account Management & Settings" style="cursor: pointer; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.2s, box-shadow 0.2s;">
+      <div class="screenshot-item" data-image="{{ '/assets/img/projects/gtx-trading-broker/ibkr-07.png' | relative_url }}" data-caption="Trading Workstation — Light Theme" style="cursor: pointer; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.2s, box-shadow 0.2s;">
         <div style="position: relative;">
-          <img src="{{ '/assets/img/projects/gtx-trading-broker/ibkr-07.png' | relative_url }}" alt="Account Management" class="img-fluid" style="width: 100%; height: auto; display: block;">
+          <img src="{{ '/assets/img/projects/gtx-trading-broker/ibkr-07.png' | relative_url }}" alt="Trading Workstation Light Theme" class="img-fluid" style="width: 100%; height: auto; display: block;">
           <div class="screenshot-overlay" style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s ease; pointer-events: none;"></div>
         </div>
-        <p class="text-center mt-2 mb-0" style="font-size: 0.9rem; color: #666; padding: 0.5rem;">Account Management & Settings</p>
+        <p class="text-center mt-2 mb-0" style="font-size: 0.9rem; color: #666; padding: 0.5rem;">Trading Workstation — Light Theme</p>
       </div>
     </div>
   </div>

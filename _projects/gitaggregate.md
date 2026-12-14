@@ -50,22 +50,22 @@ importance: 1
       <p class="text-center mt-2" style="font-size: 0.9rem; color: #666;">Main Dashboard</p>
     </div>
     <div class="col-md-4 mb-3">
-      <div class="screenshot-thumbnail" data-image="{{ '/assets/img/projects/gitaggregate/screenshot-repository-management.png' | relative_url }}" data-caption="Repository Management View - Detailed repository information and actions" style="cursor: pointer; position: relative; overflow: hidden; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
-        <img src="{{ '/assets/img/projects/gitaggregate/screenshot-repository-management.png' | relative_url }}" alt="Repository Management" class="img-fluid" style="width: 100%; height: auto; display: block; transition: transform 0.3s ease;">
+      <div class="screenshot-thumbnail" data-image="{{ '/assets/img/projects/gitaggregate/screenshot-repository-management.png' | relative_url }}" data-caption="Dashboard Theme Selector - Dark/system theme" style="cursor: pointer; position: relative; overflow: hidden; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+        <img src="{{ '/assets/img/projects/gitaggregate/screenshot-repository-management.png' | relative_url }}" alt="Dashboard Theme Selector" class="img-fluid" style="width: 100%; height: auto; display: block; transition: transform 0.3s ease;">
         <div class="screenshot-overlay" style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s ease;">
           <i class="fas fa-expand" style="color: white; font-size: 2rem;"></i>
         </div>
       </div>
-      <p class="text-center mt-2" style="font-size: 0.9rem; color: #666;">Main Dashboard Dark / System Theme</p>
+      <p class="text-center mt-2" style="font-size: 0.9rem; color: #666;">Dashboard Theme Selector — Dark/System Theme</p>
     </div>
     <div class="col-md-4 mb-3">
-      <div class="screenshot-thumbnail" data-image="{{ '/assets/img/projects/gitaggregate/screenshot-account-management.png' | relative_url }}" data-caption="Account Management Interface - Add and manage multiple Git provider accounts" style="cursor: pointer; position: relative; overflow: hidden; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
-        <img src="{{ '/assets/img/projects/gitaggregate/screenshot-account-management.png' | relative_url }}" alt="Account Management" class="img-fluid" style="width: 100%; height: auto; display: block; transition: transform 0.3s ease;">
+      <div class="screenshot-thumbnail" data-image="{{ '/assets/img/projects/gitaggregate/screenshot-account-management.png' | relative_url }}" data-caption="GitAggregate Dashboard - Light theme" style="cursor: pointer; position: relative; overflow: hidden; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+        <img src="{{ '/assets/img/projects/gitaggregate/screenshot-account-management.png' | relative_url }}" alt="GitAggregate Dashboard Light Theme" class="img-fluid" style="width: 100%; height: auto; display: block; transition: transform 0.3s ease;">
         <div class="screenshot-overlay" style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s ease;">
           <i class="fas fa-expand" style="color: white; font-size: 2rem;"></i>
         </div>
       </div>
-      <p class="text-center mt-2" style="font-size: 0.9rem; color: #666;">Account Management</p>
+      <p class="text-center mt-2" style="font-size: 0.9rem; color: #666;">Dashboard — Light Theme</p>
     </div>
     <div class="col-md-4 mb-3">
       <div class="screenshot-thumbnail" data-image="{{ '/assets/img/projects/gitaggregate/SearchModalCommandPalette.png' | relative_url }}" data-caption="Search Modal and Command Palette - Advanced search functionality and keyboard shortcuts" style="cursor: pointer; position: relative; overflow: hidden; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
@@ -77,13 +77,13 @@ importance: 1
       <p class="text-center mt-2" style="font-size: 0.9rem; color: #666;">Search Modal & Command Palette</p>
     </div>
     <div class="col-md-4 mb-3">
-      <div class="screenshot-thumbnail" data-image="{{ '/assets/img/projects/gitaggregate/Add_Images_to_Commit.png' | relative_url }}" data-caption="Add Media Attachments to Commits - Enhanced commit functionality with image and media attachments" style="cursor: pointer; position: relative; overflow: hidden; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
-        <img src="{{ '/assets/img/projects/gitaggregate/Add_Images_to_Commit.png' | relative_url }}" alt="Add Media Attachments to Commits" class="img-fluid" style="width: 100%; height: auto; display: block; transition: transform 0.3s ease;">
+      <div class="screenshot-thumbnail" data-image="{{ '/assets/img/projects/gitaggregate/Add_Images_to_Commit.png' | relative_url }}" data-caption="Commit History with Image Attachment Preview" style="cursor: pointer; position: relative; overflow: hidden; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+        <img src="{{ '/assets/img/projects/gitaggregate/Add_Images_to_Commit.png' | relative_url }}" alt="Commit History with Image Attachment" class="img-fluid" style="width: 100%; height: auto; display: block; transition: transform 0.3s ease;">
         <div class="screenshot-overlay" style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s ease;">
           <i class="fas fa-expand" style="color: white; font-size: 2rem;"></i>
         </div>
       </div>
-      <p class="text-center mt-2" style="font-size: 0.9rem; color: #666;">Add Media Attachments to Commits</p>
+      <p class="text-center mt-2" style="font-size: 0.9rem; color: #666;">Commit History with Image Attachment</p>
     </div>
   </div>
 </div>
@@ -236,11 +236,11 @@ importance: 1
     },
     {
       image: "{{ '/assets/img/projects/gitaggregate/screenshot-repository-management.png' | relative_url }}",
-      caption: "Repository Management View - Detailed repository information and actions"
+      caption: "Dashboard Theme Selector - Dark/system theme"
     },
     {
       image: "{{ '/assets/img/projects/gitaggregate/screenshot-account-management.png' | relative_url }}",
-      caption: "Account Management Interface - Add and manage multiple Git provider accounts"
+      caption: "GitAggregate Dashboard - Light theme"
     },
     {
       image: "{{ '/assets/img/projects/gitaggregate/SearchModalCommandPalette.png' | relative_url }}",
@@ -248,7 +248,7 @@ importance: 1
     },
     {
       image: "{{ '/assets/img/projects/gitaggregate/Add_Images_to_Commit.png' | relative_url }}",
-      caption: "Add Media Attachments to Commits - Enhanced commit functionality with screenshots & media attachments"
+      caption: "Commit History with Image Attachment Preview"
     }
   ];
   

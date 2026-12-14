@@ -76,7 +76,7 @@ The live TV Channel section allows users to watch live TV channels by loading .m
 <div class="row mt-4">
   <div class="col-12 mb-4">
     <div class="text-center">
-      <img src="https://raw.githubusercontent.com/dordazrodriguez/IPTV-and-Movie-App/main/Assets/tv.png" alt="TV Interface" class="img-fluid rounded shadow mx-auto d-block">
+      <img src="https://raw.githubusercontent.com/dordazrodriguez/IPTV-and-Movie-App/main/Assets/tv.png" alt="Mobile Interface" class="img-fluid rounded shadow mx-auto d-block">
       <p class="text-muted mt-2">Mobile Interface</p>
     </div>
   </div>

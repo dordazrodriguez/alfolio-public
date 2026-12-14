@@ -40,11 +40,11 @@ featured: true
   <div
     class="screenshot-item"
     data-image="{{ '/assets/img/projects/macrosnap/macrosnap_dashboard.png' | relative_url }}"
-    data-caption="MacroSnap AI Dashboard"
+    data-caption="MacroSnap AI History and Food Log"
   >
     <img
       src="{{ 'assets/img/projects/macrosnap/macrosnap_dashboard.png' | relative_url }}"
-      alt="MacroSnap Dashboard"
+      alt="MacroSnap History and Food Log"
       class="img-fluid"
     >
   </div>

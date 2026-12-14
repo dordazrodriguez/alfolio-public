@@ -116,12 +116,12 @@ Visit the live application: **[https://insurancehub-copy-819556054794.us-west1.r
       </div>
     </div>
     <div class="col-md-6 mb-4">
-      <div class="screenshot-item" data-image="{{ '/assets/img/projects/insurancehub/quote-results.png' | relative_url }}" data-caption="Live quote comparison results with market analysis and bundle optimization" style="cursor: pointer; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.2s, box-shadow 0.2s;">
+      <div class="screenshot-item" data-image="{{ '/assets/img/projects/insurancehub/quote-results.png' | relative_url }}" data-caption="Demo quote comparison results with market analysis and bundle optimization" style="cursor: pointer; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.2s, box-shadow 0.2s;">
         <div style="position: relative;">
           <img src="{{ '/assets/img/projects/insurancehub/quote-results.png' | relative_url }}" alt="Quote Results" class="img-fluid" style="width: 100%; height: auto; display: block;">
           <div class="screenshot-overlay" style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s ease; pointer-events: none;"></div>
         </div>
-        <p class="text-center mt-2 mb-0" style="font-size: 0.9rem; color: #666; padding: 0.5rem;">Live Quote Comparison Results</p>
+        <p class="text-center mt-2 mb-0" style="font-size: 0.9rem; color: #666; padding: 0.5rem;">Demo Quote Comparison Results</p>
       </div>
     </div>
     <div class="col-md-6 mb-4">
@@ -143,12 +143,12 @@ Visit the live application: **[https://insurancehub-copy-819556054794.us-west1.r
       </div>
     </div>
     <div class="col-md-6 mb-4">
-      <div class="screenshot-item" data-image="{{ '/assets/img/projects/insurancehub/wallet-search-modal.png' | relative_url }}" data-caption="AI-powered command palette search" style="cursor: pointer; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.2s, box-shadow 0.2s;">
+      <div class="screenshot-item" data-image="{{ '/assets/img/projects/insurancehub/wallet-search-modal.png' | relative_url }}" data-caption="Command palette search" style="cursor: pointer; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.2s, box-shadow 0.2s;">
         <div style="position: relative;">
           <img src="{{ '/assets/img/projects/insurancehub/wallet-search-modal.png' | relative_url }}" alt="Wallet Search Modal" class="img-fluid" style="width: 100%; height: auto; display: block;">
           <div class="screenshot-overlay" style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s ease; pointer-events: none;"></div>
         </div>
-        <p class="text-center mt-2 mb-0" style="font-size: 0.9rem; color: #666; padding: 0.5rem;">AI-Powered Command Palette</p>
+        <p class="text-center mt-2 mb-0" style="font-size: 0.9rem; color: #666; padding: 0.5rem;">Command Palette Search</p>
       </div>
     </div>
   </div>
